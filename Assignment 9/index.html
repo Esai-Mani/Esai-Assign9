@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Phonebook Application</title>
+<link
+rel="stylesheet"
+href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+/>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Contact List</h2>
+  <header class="header">
+    <form id="contactForm" class="mb-4" autocomplete="off">
+      <div class="form-row mt-4">
+        <div class="col-md-5 mb-3">
+          <input
+            type="text"
+            class="form-control"
+            id="nameInput"
+            placeholder="Eg: Esai"
+            required
+          />
+        </div>
+        <div class="col-md-6 mb-4">
+          <input
+            type="tel"
+            class="form-control"
+            id="phoneInput"
+            placeholder="Eg: 9876543210"
+            pattern="^(?:\+91[\-\s]?|91[\-\s]?|0)?[6-9][0-9]{9}$"
+            title="Enter correct contact number (10 digits, starting with 6-9, with or without +91/0)"
+            required
+          />
+        </div>
+        <div class="col-md-2 mb-2">
+          <button type="submit" class="btn btn-info btn-block">
+            Add Contact
+          </button>
+        </div>
+      </div>
+    </form>
+  </header>
+
+  <ul class="list-group" id="contactList"></ul>
+  <div id="errorMessage" class="text-danger mt-3" role="alert" style="display:none"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
